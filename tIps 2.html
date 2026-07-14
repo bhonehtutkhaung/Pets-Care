@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pets Care | Pet Care Tips</title>
+    <script src="jquery.min.js"></script>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background: pink;
+    color:white;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+nav a.active,
+nav a:hover{
+    text-decoration:underline;
+}
+
+.hero{
+    background: palevioletred;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+
+.tips{
+    padding:50px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    gap:25px;
+}
+
+.tip-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tip-card h2{
+    color:pink;
+    margin-bottom:10px;
+}
+
+.tip-card p{
+    line-height:1.6;
+    margin-bottom:8px;
+}
+
+
+.mm{
+    color:#555;
+}
+
+
+footer{
+    background:#222;
+    color: white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+#link{text-align: center;
+display: none;}
+#btn{border-radius: 15px;border-width: 30px;}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+    
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 Pets Care</div>
+    <nav>
+        <a href="#" class="active">Pet Care Tips</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <h1>Pet Care Tips</h1>
+    <p>Simple Tips to Keep Your Pets Healthy & Happy</p>
+</section>
+
+
+<section class="tips">
+    <div class="container">
+
+        <div class="tip-card">
+            <h2>1. Proper Nutrition</h2>
+            <p>
+                Provide balanced and nutritious food suitable for your pet’s age
+                and type.
+            </p>
+            <p class="mm">
+                အိမ်မွေးတိရစ္ဆာန်၏ အသက်အရွယ်နှင့် အမျိုးအစားအလိုက်
+                သင့်လျော်သော အာဟာရပြည့်ဝသော အစားအစာပေးပါ။
+            </p>
+        </div><br>
+
+        <div class="tip-card">
+            <h2>2. Clean Drinking Water</h2>
+            <p>
+                Always make sure your pet has access to clean and fresh water.
+            </p>
+            <p class="mm">
+                အမြဲတမ်း သန့်ရှင်းသော ရေသောက်ရရှိနိုင်အောင် စောင့်ရှောက်ပါ။
+            </p>
+        </div><br>
+
+        <div class="tip-card">
+            <h2>3. Regular Exercise</h2>
+            <p>
+                Daily exercise helps pets stay active, healthy, and stress-free.
+            </p>
+            <p class="mm">
+                နေ့စဉ်လေ့ကျင့်ခန်းလုပ်ခြင်းသည်
+                ကျန်းမာရေးကောင်းမွန်စေပြီး စိတ်ဖိစီးမှုလျော့နည်းစေပါသည်။
+            </p>
+        </div><br>
+
+        <div class="tip-card">
+            <h2>4. Grooming & Hygiene</h2>
+            <p>
+                Regular grooming keeps your pet clean and prevents skin problems.
+            </p>
+            <p class="mm">
+                ပုံမှန်သန့်ရှင်းရေးလုပ်ပေးခြင်းသည်
+                အရေပြားရောဂါများကို ကာကွယ်ပေးပါသည်။
+            </p>
+        </div><br>
+
+        <div class="tip-card">
+            <h2>5. Health Check-Ups</h2>
+            <p>
+                Visit the veterinarian regularly for health check-ups and
+                vaccinations.
+            </p>
+            <p class="mm">
+                ဆေးထိုးခြင်းနှင့် ကျန်းမာရေးစစ်ဆေးမှုများအတွက်
+                တိရစ္ဆာန်ဆရာဝန်ထံ ပုံမှန်သွားရောက်ပါ။
+            </p>
+        </div><br>
+
+        <div class="tip-card">
+            <h2>6. Love & Attention</h2>
+            <p>
+                Spend quality time with your pets to build trust and happiness.
+            </p>
+            <p class="mm">
+                အချိန်ပေး၍ ချစ်ခင်စောင့်ရှောက်ခြင်းက
+                ယုံကြည်မှုနှင့် ပျော်ရွှင်မှုကို တိုးစေပါသည်။
+            </p>
+        </div><br>
+
+    </div>
+    <br>
+     <div id="link">
+            
+                    <a href="ITSM PROJECT.2.html">Home</a>
+                    <a href="about 2.html">About</a>
+                    <a href="services 2.html">Services</a>
+                   <a href="contactus2.html">Contact</a>
+            
+    </div>
+    <br><br>
+     <button id="btn">Show Page</button>
+        
+          <script class="select">
+            $(document).ready(function(){
+                $("#btn").click(function(){
+                    $("#link").toggle();
+                    
+                    })
+                })
+        </script>
+
+
+</section>
+<footer>
+    <p>© 2026 Pets Care. All Rights Reserved.</p>
+</footer>
