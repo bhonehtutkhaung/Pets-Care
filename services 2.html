@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pets Care | Services</title>
+    <script src="jquery.min.js"></script>
+    <style>
+       *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background: pink;
+    color:white;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+nav a.active,
+nav a:hover{
+    text-decoration:underline;
+}
+
+
+.hero{
+    background: palevioletred;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+
+.services{
+    padding:50px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.service-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-card h2{
+    color: palevioletred;
+    margin-bottom:12px;
+}
+
+.service-card p{
+    line-height:1.6;
+    margin-bottom:8px;
+}
+
+
+.mm{
+    color:#555;
+}
+
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+#link{text-align: center;display: none;}
+
+#btn{
+    border-radius: 15px;border-width: 30px;
+}
+   </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 Pets Care</div>
+    <nav>
+        <a href="#" class="active">Services</a>
+    </nav>
+</header>
+<section class="hero">
+    <h1>Our Services</h1>
+    <p>Professional Care for Your Lovely Pets</p>
+</section>
+
+
+<section class="services">
+    <div class="container">
+
+        
+        <div class="service-card">
+            <h2>Pet Health Care</h2>
+            <p>
+                We provide regular health check-ups and basic veterinary guidance
+                to keep your pets healthy and active.
+            </p>
+            <p class="mm">
+                အိမ်မွေးတိရစ္ဆာန်များ ကျန်းမာရေးကောင်းမွန်စေရန်
+                ပုံမှန်စစ်ဆေးမှုများနှင့် အခြေခံဆေးကုသမှုအကြံပေးချက်များ
+                ပေးပါသည်။
+            </p>
+        </div><br>
+
+        
+        <div class="service-card">
+            <h2>Pet Grooming</h2>
+            <p>
+                Our grooming service includes bathing, hair trimming, nail cutting,
+                and overall hygiene care for pets.
+            </p>
+            <p class="mm">
+                ရေချိုးပေးခြင်း၊ အမွှေးညှပ်ခြင်း၊ လက်သည်းညှပ်ခြင်းနှင့်
+                သန့်ရှင်းရေးဝန်ဆောင်မှုများ ပေးပါသည်။
+            </p>
+        </div><br>
+
+    
+        <div class="service-card">
+            <h2>Pet Boarding & Day Care</h2>
+            <p>
+                Safe and comfortable boarding services are available when pet
+                owners are busy or traveling.
+            </p>
+            <p class="mm">
+                ပိုင်ရှင်များ မအားလပ်သောအချိန်များတွင်
+                အိမ်မွေးတိရစ္ဆာန်များကို လုံခြုံစွာ စောင့်ရှောက်ပေးပါသည်။
+            </p>
+        </div><br>
+
+        
+        <div class="service-card">
+            <h2>Pet Food & Nutrition</h2>
+            <p>
+                We provide guidance on proper pet food and balanced nutrition
+                based on pet age and type.
+            </p>
+            <p class="mm">
+                အိမ်မွေးတိရစ္ဆာန်အမျိုးအစားနှင့် အသက်အရွယ်အလိုက်
+                သင့်လျော်သော အစားအစာအကြံပေးချက်များ ပေးပါသည်။
+            </p>
+        </div><br>
+
+        
+        <div class="service-card">
+            <h2>Pet Training</h2>
+            <p>
+                Basic training services help pets improve their behavior,
+                obedience, and social skills.
+            </p>
+            <p class="mm">
+                အိမ်မွေးတိရစ္ဆာန်များ၏ အပြုအမူကောင်းမွန်စေရန်
+                အခြေခံလေ့ကျင့်မှုများ ပံ့ပိုးပေးပါသည်။
+            </p>
+        </div><br>
+
+    
+        <div class="service-card">
+            <h2>Emergency Care Guidance</h2>
+            <p>
+                Quick guidance and support are provided during pet emergencies
+                to ensure safety.
+            </p>
+            <p class="mm">
+                အရေးပေါ်အခြေအနေများတွင် အမြန်ဆုံးအကြံပေးကူညီမှုများ
+                ပေးအပ်ပါသည်။
+            </p>
+        </div>
+    </div>
+    <br>
+    <div id="link">
+            
+                    <a href="ITSM PROJECT.2.html">Home</a>
+                    <a href="about 2.html">About</a>
+                    <a href="tips 2.html">Tips</a>
+                   <a href="contactus2.html">Contact</a>
+            
+    </div>
+    <br><br>
+     <button id="btn">Show Page</button>
+        
+          <script class="select">
+            $(document).ready(function(){
+                $("#btn").click(function(){
+                    $("#link").toggle()
+                    
+                    
+                    });
+                });
+        </script>
+</section>
+        
+
+<footer>
+    <p>© 2026 Pets Care. All Rights Reserved.</p>
+</footer>
+
+</body>
+
+</html>

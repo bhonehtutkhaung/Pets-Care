@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pets Care | About Us</title>
+    <script src="jquery.min.js"></script>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+    background-image: url();
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background: pink;
+    color:white;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+
+nav a.active{
+    text-decoration:underline;
+}
+
+/* ===== Hero ===== */
+.title{
+    background: palevioletred;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+/* ===== About Section ===== */
+.about{
+    padding:50px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius: 20px;
+    box-shadow: yellowgreen;
+}
+
+.card h2{
+    margin-bottom:15px;
+    color: palevioletred;
+}
+
+.card p{
+    line-height:1.7;
+    margin-bottom:10px;
+}
+
+.card ul{
+    margin-left:20px;
+    margin-bottom:10px;
+}
+
+.card ul li{
+    margin-bottom:8px;
+}
+
+
+.mm{
+    color:#555;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+    margin-top:30px;
+}
+
+#link{
+
+    text-align: center;display: none;
+}
+
+#btn{
+    border-radius: 15px;border-width: 30px;
+}
+
+#btn1{border-radius:7px;width: 80px;height: 30px;float: right;}
+
+#btn2{border-radius:7px;width: 80px;height: 30px;float: right;}
+
+#btn3{border-radius:7px;width: 80px;height: 30px;float: right;}
+
+
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 Pets Care</div>
+    <nav>
+        <a href="#" class="active">About</a>
+    </nav>
+</header>
+
+
+<div class="title">
+    <h1>About Pets Care</h1><br>
+    <p>Caring for Pets with Love & Responsibility</p>
+</div>
+
+
+<section class="about">
+    <div class="container">
+
+        <div class="card">
+            <h2>Who We Are  <button id="btn1">Translate</button></h2> 
+            <p class="para1">
+                Pets Care is a pet care website dedicated to helping pet owners
+                provide the best care for their pets. We share useful information,
+                services, and guidance to keep pets healthy and happy.
+            </p>
+           
+        </div>
+
+        <div class="card">
+            <h2>Our Mission <button id="btn2">Translate</button></h2>
+            <p class="para2">
+                Our mission is to improve the quality of life for pets by providing
+                reliable information, professional services, and proper care guidance.
+            </p>
+
+            
+
+          
+        </div>
+
+        <div class="card">
+            <h2>Our Vision <button id="btn3">Translate</button></h2>
+            <p class="para3">
+                We aim to become a trusted pet care platform that connects pet owners
+                with the right care, knowledge, and services.
+            </p>
+          
+        </div>
+
+        <div class="card">
+            <h2>Why Choose Us</h2>
+            <ul>
+                <li>Professional & Caring Team</li>
+                <li>Pet-Friendly Environment</li>
+                <li>Reliable Information</li>
+                <li>Love and Responsibility</li>
+            </ul>
+            <ul class="mm">
+                <li>ကျွမ်းကျင်ပြီး စေတနာပါဝင်သော ဝန်ထမ်းများ</li>
+                <li>အိမ်မွေးတိရစ္ဆာန်အတွက် လုံခြုံသော ပတ်ဝန်းကျင်</li>
+                <li>ယုံကြည်စိတ်ချရသော အချက်အလက်များ</li>
+                <li>ချစ်ခြင်းမေတ္တာနှင့် တာဝန်ယူမှု</li>
+            </ul>
+        </div>
+       
+
+    </div>
+        <div id="link">
+            
+                    <a href="ITSM PROJECT.2.html">Home</a>
+                    <a href="services 2.html">Services</a>
+                    <a href="TIps 2.html">Tips</a>
+                   <a href="contactus2.html">Contact</a>
+            
+    </div>
+
+    
+
+    </div>
+   
+
+    <br><br>
+
+         <button id="btn">Show Page</button>
+        
+          <script class="select">
+            $(document).ready(function(){
+                $("#btn").click(function(){
+                    $("#link").toggle();
+                    
+                    })
+            
+            $("#btn1").click(function(){
+                $(".para1").after("<p>Pets care သည် အိမ်မွေးတိရစ္ဆာန်များ၏ အိမ်မွေးတိရစ္ဆာန်ပိုင်ရှင်များအတွက် ကူညီပေးရန် ရည်ရွယ်ထားသော အိမ်မွေးတိရစ္ဆာန်စောင့်ရှောက်မှု website ဖြစ်သည်။ကျွန်ုပ်တို့သည် အိမ်မွေးတိရစ္ဆာန်များ ကျန်းမာပျော်ရွှင်စေရန် အသုံးဝင်သော အချက်အလက်များနှင့် ၊ ဝန်ဆောင်မှုများနှင့် လမ်းညွှန်ချက်များကို မျှဝေပေးပါသည်။</p>")
+            })
+
+            $("#btn2").click(function(){
+                $(".para2").after("<p>ကျွန်ုပ်တို့၏ ရည်ရွယ်ချက်မှာ အိမ်မွေးတိရစ္ဆာန်များကိုကျန်းမာပျော်ရွှင်စေပြီး ယုံကြည်စိတ်ချရသောအချက်အလက်များ ပေးအပ်ရန်ဖြစ်ပါသည်။</p>")
+
+            })      
+
+            $("#btn3").click(function(){
+                $(".para3").after("<p> Pets Care ကို အိမ်မွေးတိရစ္ဆာန်များအတွက် ယုံကြည်စိတ်ချရဆုံး Pet Care Platform တစ်ခုအဖြစ် တည်ဆောက်ရန် ရည်မှန်းထားပါသည်။</p>")
+
+            })      
+            
+                });
+        
+         </script>
+</section>
+    
+         
+        
+<footer>
+    <p>© 2026 Pets Care. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

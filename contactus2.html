@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pets Care | Contact Us</title>
+    <script src="jquery.min.js"></script>
+    <script type="text/javascript">function sayHello(){alert("Thanks for visiting and rating.If you want to know more informations for pets care,you will contact to us.")}</script>
+    <style>
+
+    
+       *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+    background-image: url("pets 18.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:25px 40px;
+    background-color:pale;
+    color: black;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color: black;
+}
+
+.active{color: black;}
+
+nav a{
+    color:deepskyblue;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+nav a.active,
+nav a:hover{
+    text-decoration:underline;
+}
+
+
+.hero{
+    
+    color:black;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+
+.contact{
+    padding:60px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:30px;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h2{
+    color:pink;
+    margin-bottom:15px;
+}
+
+.contact-info p{
+    line-height:1.6;
+    margin-bottom:10px;
+}
+
+.contact-info ul{
+    list-style:none;
+    margin-top:15px;
+}
+
+.contact-info li{
+    margin-bottom:10px;
+}
+
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+    color:pink;
+    margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background: pink;
+    color:white;
+    font-size:16px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:skyblue;
+}
+
+
+.mm{
+    color:black;font-size:20px;
+}
+
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+    
+    
+}
+
+#link{text-align: center;
+display: none;}
+
+#option{float:right;text-align: justify;}
+
+#confirm{width: 140px;
+    height: 40px;
+    font-size: 20px;
+    border-color: coral;
+    border-radius:16px;
+}
+
+#submit:hover{background-color:skyblue;}
+
+#btn{border-width: 30px;border-radius: 15px;float:left;}
+
+
+.clear{clear: right;}
+   
+    </style>
+</head>
+<body>
+    
+<header>
+    <div class="logo">🐾 Pets Care</div>
+    <nav>
+        <a href="#" class="active">Contact Us</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Contact Us</h1>
+    <p>We are here to help you and your lovely pets</p><br>
+    
+
+
+<section class="contact">
+    <div class="container">
+
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>
+                Feel free to contact us for pet care services, advice, or support.
+            </p>
+            <p class="mm">
+                အိမ်မွေးတိရစ္ဆာန်စောင့်ရှောက်မှု၊ အကြံပေးချက်များအတွက်
+                လွတ်လပ်စွာ ဆက်သွယ်နိုင်ပါသည်။
+            </p>
+
+            <ul>
+                <li>📍 Address: Zabuthiri Township,Naypyitaw, Myanmar</li>
+                <li>☎ Hotline +9567 333 444,+9567 333 555</li>
+                <li>📧 Email: petscare@gmail.com</li>
+                <li>⏰ Open: Mon - Sat (9AM - 6PM)</li>
+            </ul>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+<form id="contactForm">
+    <input type="text" id="userName" placeholder="Your Name">
+    <input type="email" id="userEmail" placeholder="Your Email">
+    <input type="text" id="subject" placeholder="Subject">
+    <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+    <button type="submit" id="submitBtn">Send Message</button>
+</form>
+        </div>
+
+    </div>
+    <br>
+    <div id="link">
+        <a href="ITSM PROJECT.2.html">Home</a>
+        <a href="about 2.html">About</a>
+        <a href="services 2.html">Services</a>
+        <a href="tips 2.html">Tips</a>
+    </div>
+    <div id="option">
+        <h3>Describe Your Option</h3><br>
+
+        <input type="radio" name="Option" >  This is excellent.<br>
+
+        <input type="radio" name="Option">   This is useful. <br>
+
+        <input type="radio" name="Option">   This is normal. <br><br>
+
+         <input type="button" onclick="sayHello()" value="Confirm" id="confirm">
+    </div>
+   
+    <br><br>
+     <button id="btn">Show Page</button>
+     
+           
+          <script class="select">
+            $(document).ready(function(){
+                $("#btn").click(function(){
+                    $("#link").toggle();
+                    
+                    })
+                });                                                            
+            $(document).ready(function() {
+                $('#contactForm').on('submit', function(e) {
+                    e.preventDefault();
+                    var name = $('#userName').val();
+                    var email = $('#userEmail').val();
+                    var sub = $('#subject').val();
+                    var msg = $('#message').val();
+            alert("Thank you so much for contacting us.\n" + 
+             "Here are your informations:\n\n" + 
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n" +
+            "Subject: " + sub + "\n" +
+            "Message: " + msg
+        );
+    });
+});
+        </script>
+</section><br><br>
+
+<footer class="footer">
+    <p>© 2026 Pets Care. All Rights Reserved.</p>
+</footer>
+
+
+
+</body>
+</html>

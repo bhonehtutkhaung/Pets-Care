@@ -1,0 +1,117 @@
+.header{
+    background-color: pink;background-image:cover;
+}
+.h2{
+    display: inline-block;
+    margin-right: 900px;
+    color: white;
+}
+body{ background-image: url("pets 19.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.nav{
+    display: inline-block;
+    
+
+    
+}
+
+
+
+
+.alllink{text-decoration: none;}
+
+.link{
+    text-decoration: none;
+    color: white;
+    margin-right: 10px;
+    font-style: italic;
+    font-size: 25px;
+    
+}
+
+.text:hover{text-decoration: underline;
+
+}
+
+
+.div1{
+    background-color: palevioletred;
+    padding-top: 2px;
+    color:aliceblue;
+    padding-bottom: 20px;
+
+}
+.div1 p{
+    font-size: small;
+    margin-left: 20px;
+}
+.div1 h3{
+    margin-left: 20px;
+}
+.btn{
+    margin-left: 20px;
+}
+.div2{
+    text-align: center;
+}
+.div2 p{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.div2 h2{color: black;}
+
+.div3 h2{color: black;}
+
+
+
+.services-container{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    flex: 1;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.section{
+    text-align: center;
+    color: black;
+}
+
+.card img {
+    width: 200px;
+    height: 180px;
+    
+}
+
+.img1{display:none;}
+.img2{display:none;}
+.img3{display:none;}
+
+.card h3 { padding: 15px 0 5px; color: #2d6a12; }
+.card p { padding: 5px 15px 20px; font-size: 15px; color:blueviolet}
+
+
+
+#btn1{font-size: 20px;}
+#btn2{font-size: 20px;}
+#btn3{font-size: 20px;}
+
+
+.btn-:hover{background-color:green;}
+
+.footer{
+    text-align: center;
+}
